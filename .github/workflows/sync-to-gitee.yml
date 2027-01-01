@@ -43,12 +43,15 @@ jobs:
           fi
 
       - name: 强制同步到 Gitee（供投影仪国内直连）
-        if: ${{ secrets.GITEE_USERNAME != '' && secrets.GITEE_REPO != '' && secrets.GITEE_TOKEN != '' }}
         env:
           GITEE_USERNAME: ${{ secrets.GITEE_USERNAME }}
           GITEE_REPO: ${{ secrets.GITEE_REPO }}
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
+          if [ -z "$GITEE_USERNAME" ] || [ -z "$GITEE_REPO" ] || [ -z "$GITEE_TOKEN" ]; then
+            echo "未配置 Gitee Secrets，跳过同步"
+            exit 0
+          fi
           git remote remove gitee 2>/dev/null || true
           git remote add gitee "https://${GITEE_USERNAME}:${GITEE_TOKEN}@gitee.com/${GITEE_USERNAME}/${GITEE_REPO}.git"
           CURRENT_BRANCH=$(git rev-parse --abbrev-ref HEAD)
