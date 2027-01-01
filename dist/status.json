@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 18:15:57 +0800",
+  "updated_at": "2027-01-01 22:51:48 +0800",
   "total_checked": 43,
   "healthy_count": 27,
   "best_source": {
     "name": "饭太硬(net)",
     "url": "http://www.饭太硬.net/tv",
     "sites_count": 49,
-    "latency_ms": 1003,
+    "latency_ms": 393,
     "spider_ok": true,
-    "score": 121.58
+    "score": 124.63
   },
   "sources": [
     {
@@ -18,28 +18,8 @@
       "format": "base64_image",
       "sites_count": 49,
       "spider_ok": true,
-      "latency_ms": 1003,
-      "score": 121.58
-    },
-    {
-      "name": "王二小放牛娃",
-      "url": "http://tvbox.王二小放牛娃.top",
-      "origin": "direct",
-      "format": "json",
-      "sites_count": 99,
-      "spider_ok": true,
-      "latency_ms": 1150,
-      "score": 121.25
-    },
-    {
-      "name": "摸鱼儿",
-      "url": "http://我不是.摸鱼儿.top",
-      "origin": "direct",
-      "format": "json",
-      "sites_count": 100,
-      "spider_ok": true,
-      "latency_ms": 1196,
-      "score": 121.02
+      "latency_ms": 393,
+      "score": 124.63
     },
     {
       "name": "老刘备",
@@ -48,8 +28,18 @@
       "format": "json",
       "sites_count": 234,
       "spider_ok": true,
-      "latency_ms": 60,
-      "score": 120.7
+      "latency_ms": 147,
+      "score": 120.27
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "http://我不是.摸鱼儿.top",
+      "origin": "direct",
+      "format": "json",
+      "sites_count": 100,
+      "spider_ok": true,
+      "latency_ms": 1385,
+      "score": 120.08
     },
     {
       "name": "香雅情",
@@ -58,18 +48,18 @@
       "format": "json",
       "sites_count": 48,
       "spider_ok": true,
-      "latency_ms": 82,
-      "score": 119.79
+      "latency_ms": 54,
+      "score": 119.93
     },
     {
-      "name": "🚀13-南风",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
-      "origin": "multi:Noimank多仓",
-      "format": "aes_cbc",
-      "sites_count": 101,
+      "name": "王二小(kstore)",
+      "url": "https://d.kstore.dev/download/9280/wex.json",
+      "origin": "direct",
+      "format": "json",
+      "sites_count": 99,
       "spider_ok": true,
-      "latency_ms": 58,
-      "score": 117.71
+      "latency_ms": 930,
+      "score": 119.35
     },
     {
       "name": "💎无邪┃高天流云线路",
@@ -78,8 +68,8 @@
       "format": "json",
       "sites_count": 298,
       "spider_ok": true,
-      "latency_ms": 67,
-      "score": 117.66
+      "latency_ms": 42,
+      "score": 117.79
     },
     {
       "name": "💎无邪┃老刘备线路",
@@ -88,8 +78,8 @@
       "format": "json",
       "sites_count": 234,
       "spider_ok": true,
-      "latency_ms": 82,
-      "score": 117.59
+      "latency_ms": 46,
+      "score": 117.77
     },
     {
       "name": "🚀15-健康家用",
@@ -98,28 +88,8 @@
       "format": "json",
       "sites_count": 64,
       "spider_ok": true,
-      "latency_ms": 110,
-      "score": 117.45
-    },
-    {
-      "name": "🚀5-Clun在线",
-      "url": "https://clun.top/box.json",
-      "origin": "multi:Noimank多仓",
-      "format": "json",
-      "sites_count": 102,
-      "spider_ok": true,
-      "latency_ms": 118,
-      "score": 117.41
-    },
-    {
-      "name": "💎无邪┃分享者线路",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json",
-      "origin": "multi:💛无邪聚合仓🍭聚合全网🍭",
-      "format": "json",
-      "sites_count": 168,
-      "spider_ok": true,
-      "latency_ms": 123,
-      "score": 117.39
+      "latency_ms": 49,
+      "score": 117.75
     },
     {
       "name": "🚀1-心魔在线",
@@ -128,8 +98,8 @@
       "format": "json",
       "sites_count": 151,
       "spider_ok": true,
-      "latency_ms": 139,
-      "score": 117.31
+      "latency_ms": 69,
+      "score": 117.66
     },
     {
       "name": "🚀10-高天流云js",
@@ -138,18 +108,38 @@
       "format": "json",
       "sites_count": 298,
       "spider_ok": true,
-      "latency_ms": 150,
-      "score": 117.25
+      "latency_ms": 67,
+      "score": 117.66
     },
     {
-      "name": "💎无邪┃香雅晴线路",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "name": "🚀13-南风",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "origin": "multi:Noimank多仓",
+      "format": "aes_cbc",
+      "sites_count": 101,
+      "spider_ok": true,
+      "latency_ms": 95,
+      "score": 117.53
+    },
+    {
+      "name": "💎无邪┃分享者线路",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json",
       "origin": "multi:💛无邪聚合仓🍭聚合全网🍭",
       "format": "json",
-      "sites_count": 48,
+      "sites_count": 168,
       "spider_ok": true,
-      "latency_ms": 61,
-      "score": 116.9
+      "latency_ms": 98,
+      "score": 117.51
+    },
+    {
+      "name": "🚀5-Clun在线",
+      "url": "https://clun.top/box.json",
+      "origin": "multi:Noimank多仓",
+      "format": "json",
+      "sites_count": 102,
+      "spider_ok": true,
+      "latency_ms": 100,
+      "score": 117.5
     },
     {
       "name": "🚀11-高天流云 XYQ",
@@ -158,8 +148,18 @@
       "format": "json",
       "sites_count": 49,
       "spider_ok": true,
-      "latency_ms": 150,
-      "score": 116.85
+      "latency_ms": 43,
+      "score": 117.38
+    },
+    {
+      "name": "💎无邪┃香雅晴线路",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+      "origin": "multi:💛无邪聚合仓🍭聚合全网🍭",
+      "format": "json",
+      "sites_count": 48,
+      "spider_ok": true,
+      "latency_ms": 36,
+      "score": 117.02
     },
     {
       "name": "🚀7-香雅情",
@@ -168,18 +168,8 @@
       "format": "json",
       "sites_count": 48,
       "spider_ok": true,
-      "latency_ms": 80,
-      "score": 116.8
-    },
-    {
-      "name": "🚀无邪┃王二小备用",
-      "url": "https://9280.kstore.vip/newwex.json",
-      "origin": "multi:💚无邪优选仓🍭热门推荐🍭",
-      "format": "json",
-      "sites_count": 99,
-      "spider_ok": true,
-      "latency_ms": 350,
-      "score": 116.25
+      "latency_ms": 42,
+      "score": 116.99
     },
     {
       "name": "🚀无邪┃饭太硬备用",
@@ -188,8 +178,8 @@
       "format": "base64_image",
       "sites_count": 49,
       "spider_ok": true,
-      "latency_ms": 298,
-      "score": 116.11
+      "latency_ms": 274,
+      "score": 116.23
     },
     {
       "name": "🚀2-饭太硬推荐",
@@ -198,8 +188,18 @@
       "format": "base64_image",
       "sites_count": 49,
       "spider_ok": true,
-      "latency_ms": 340,
-      "score": 115.9
+      "latency_ms": 344,
+      "score": 115.88
+    },
+    {
+      "name": "🚀无邪┃王二小备用",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "origin": "multi:💚无邪优选仓🍭热门推荐🍭",
+      "format": "json",
+      "sites_count": 99,
+      "spider_ok": true,
+      "latency_ms": 732,
+      "score": 114.34
     },
     {
       "name": "🚀无邪┃摸鱼备用",
@@ -208,18 +208,8 @@
       "format": "json",
       "sites_count": 100,
       "spider_ok": true,
-      "latency_ms": 855,
-      "score": 113.72
-    },
-    {
-      "name": "🚀无邪┃肥猫线路",
-      "url": "http://肥猫.net",
-      "origin": "multi:💚无邪优选仓🍭热门推荐🍭",
-      "format": "json",
-      "sites_count": 43,
-      "spider_ok": true,
-      "latency_ms": 356,
-      "score": 113.42
+      "latency_ms": 1045,
+      "score": 112.78
     },
     {
       "name": "💎无邪┃肥猫线路",
@@ -228,8 +218,18 @@
       "format": "json",
       "sites_count": 43,
       "spider_ok": true,
-      "latency_ms": 402,
-      "score": 113.19
+      "latency_ms": 500,
+      "score": 112.7
+    },
+    {
+      "name": "🚀无邪┃肥猫线路",
+      "url": "http://肥猫.net",
+      "origin": "multi:💚无邪优选仓🍭热门推荐🍭",
+      "format": "json",
+      "sites_count": 43,
+      "spider_ok": true,
+      "latency_ms": 512,
+      "score": 112.64
     },
     {
       "name": "菜妮丝",
@@ -238,18 +238,8 @@
       "format": "json",
       "sites_count": 37,
       "spider_ok": true,
-      "latency_ms": 197,
-      "score": 112.81
-    },
-    {
-      "name": "🚀无邪┃摸鱼线路",
-      "url": "http://我不是.摸鱼儿.cc",
-      "origin": "multi:💚无邪优选仓🍭热门推荐🍭",
-      "format": "json",
-      "sites_count": 100,
-      "spider_ok": true,
-      "latency_ms": 1297,
-      "score": 111.52
+      "latency_ms": 266,
+      "score": 112.47
     },
     {
       "name": "🚀无邪┃肥猫备用",
@@ -258,8 +248,18 @@
       "format": "json",
       "sites_count": 43,
       "spider_ok": true,
-      "latency_ms": 777,
-      "score": 111.31
+      "latency_ms": 557,
+      "score": 112.42
+    },
+    {
+      "name": "🚀无邪┃摸鱼线路",
+      "url": "http://我不是.摸鱼儿.cc",
+      "origin": "multi:💚无邪优选仓🍭热门推荐🍭",
+      "format": "json",
+      "sites_count": 100,
+      "spider_ok": true,
+      "latency_ms": 1184,
+      "score": 112.08
     }
   ]
 }
