@@ -438,7 +438,9 @@ def main() -> int:
         return 2
 
     DIST_DIR.mkdir(parents=True, exist_ok=True)
-    now_str = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S +0800")
+    now_bj = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
+    now_str = now_bj.strftime("%Y-%m-%d %H:%M:%S +0800")
+    short_ts = now_bj.strftime("%m-%d %H:%M")
 
     # 4. 生成多仓配置 dist/dc.json（影视仓配置此地址即可无感自动用第 1 条最稳线路）
     dc_urls = []
@@ -448,7 +450,7 @@ def main() -> int:
         seen_names[base_name] = seen_names.get(base_name, 0) + 1
         display_name = base_name if seen_names[base_name] == 1 else f"{base_name}-{seen_names[base_name]}"
         if idx == 1:
-            display_name = f"★推荐-{display_name}"
+            display_name = f"★推荐-{display_name} [{short_ts}]"
         dc_urls.append({"url": r.url, "name": display_name})
 
     dc_payload = {"urls": dc_urls}
